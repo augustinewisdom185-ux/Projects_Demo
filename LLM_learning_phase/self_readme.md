@@ -18,8 +18,9 @@ This project walks through the complete forward pass of a single-head decoder-on
 
 1. Clone this repository:
    ```bash
-   git clone <your-repo-url>
-   cd <your-repo-folder>
+   git clone https://github.com/augustinewisdom185-ux
+   cd Projects_Demo/LLM_learning_phase
+
    ```
 2. Install the required packages:
    ```bash
@@ -30,8 +31,8 @@ This project walks through the complete forward pass of a single-head decoder-on
 
 ```text
 ├── the_verdict.txt    # Source text file (~5,148 tokens)
-├── attention.py       # Dataset, embeddings, and SelfAttention implementation
-└── README.md
+├── self_attention.py       # Dataset, embeddings, and SelfAttention implementation
+└── self_readme.md
 ```
 
 ## Usage
